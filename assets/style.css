@@ -1,0 +1,96 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(90deg,#8b0000,#b30000);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header img { width: 50px; }
+
+/* LAYOUT */
+.layout {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 230px;
+    background: white;
+    padding: 15px;
+    border-right: 1px solid #ddd;
+    min-height: 100vh;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #8b0000;
+    color: white;
+    margin-bottom: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar button:hover { background:#600000; }
+
+.sidebar .active {
+    background:#2e86de;
+}
+
+/* CONTENT */
+.content { flex:1; padding:25px; }
+
+/* FORM */
+.container {
+    max-width: 800px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+label {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-weight:bold;
+    margin-top:12px;
+}
+
+input, select {
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* BUTTON */
+button {
+    background:#8b0000;
+    color:white;
+    padding:10px;
+    border:none;
+    margin-top:15px;
+    cursor:pointer;
+    border-radius:6px;
+    transition:0.2s;
+}
+
+button:hover { background:#600000; }
+
+/* STATUS */
+.error { color:red; }
+.success { color:green; }
